@@ -1,0 +1,1 @@
+The project is a Java application designed to announce, manage and schedule podcast episodes inside a text file. The interface was designed using Javafx tools and it displays visuals that let admins specify type, duration, time_scheduled and other episode details. The backend uses OOP concepts (inheritance, polymorphism) to control the creation and management of the episodes. 
